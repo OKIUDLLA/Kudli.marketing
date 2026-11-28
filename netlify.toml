@@ -48,6 +48,19 @@
   status = 404
   force = true
 
+# === Zdrojové kódy funkcí: na webu nejsou dostupné ===
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# === Děkovací stránka KanálOS: nezobrazovat ve vyhledávačích ===
+[[headers]]
+  for = "/kanalos-dekuji"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # === Force HTTPS + www ===
 [[redirects]]
   from = "http://kudlimarketing.cz/*"

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Díky – Kudli.</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root { --paper: #F5F3EE; --surface: #FFFFFF; --ink: #1A1A1A; --muted: #555555; --light: #999999; --line: #DDD9D0; --term: #1A1A1A; --term-fg: #F5F3EE;
+  --f-sans: -apple-system, "Helvetica Neue", system-ui, "Segoe UI", Roboto, Arial, sans-serif; --f-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.7 var(--f-sans); }
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { color: var(--muted); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.brand { font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+.brand span { color: var(--light); }
+.brand small { font-size: inherit; }
+.wrap { max-width: 760px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); padding-block: 24px 72px; display: flex; flex-direction: column; gap: 28px; }
+h1 { font: 800 clamp(2.2rem, 6vw, 3.2rem)/1.08 var(--f-sans); letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+h2 { font: 700 1.15rem/1.3 var(--f-sans); margin: 0; }
+p { margin: 0; }
+.lede { font-size: 1.1rem; color: var(--muted); }
+.tc { font: 600 0.7rem/1 var(--f-sans); letter-spacing: 3px; text-transform: uppercase; color: var(--light); display: flex; gap: 10px; align-items: center; }
+.tc i { width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: grid; gap: 14px; }
+.card p { color: var(--muted); }
+.cmd { display: flex; align-items: center; gap: 10px; background: var(--term); color: var(--term-fg); border-radius: 6px; padding: 10px 10px 10px 14px; font: 400 0.8rem/1.5 var(--f-mono); min-width: 0; }
+.cmd code { flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+.copy { font: 600 0.72rem/1 var(--f-sans); color: var(--term-fg); background: rgba(245,243,238,0.12); border: 0; border-radius: 4px; padding: 8px 10px; cursor: pointer; flex: none; }
+.btn { font: 600 0.95rem/1 var(--f-sans); letter-spacing: 0.02em; color: var(--paper); background: var(--ink); border-radius: 6px; padding: 16px 28px; text-decoration: none; display: inline-block; justify-self: start; }
+.btn:hover { color: var(--paper); background: #333333; }
+ol { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; color: var(--muted); }
+code { font-family: var(--f-mono); font-size: 0.88em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="/kanalos" aria-label="Kudli. KanálOS, úvod">Kudli<span>.</span> <small>KanálOS</small></a>
+
+  <p class="tc"><i aria-hidden="true"></i> Natočeno</p>
+  <h1>Díky, KanálOS je tvůj.</h1>
+  <p class="lede">Za chvíli ti přijde e-mail s tlačítkem na potvrzení adresy. Po potvrzení pošlu návod a šablonu bible kanálu. Když nic nepřijde, mrkni do složky Hromadné nebo Spam. KanálOS samotný máš tady hned:</p>
+
+  <div class="card">
+    <h2>KanálOS na GitHubu</h2>
+    <p>15 skillů od Kudli., celý kód pod licencí MIT.</p>
+    <a class="btn" href="https://github.com/OKIUDLLA/kanalos">Otevřít KanálOS</a>
+  </div>
+
+  <div class="card">
+    <h2>Instalace do Claude Code</h2>
+    <div class="cmd"><code>claude plugin marketplace add OKIUDLLA/kanalos</code><button class="copy" type="button" data-copy="claude plugin marketplace add OKIUDLLA/kanalos">Kopírovat</button></div>
+    <div class="cmd"><code>claude plugin install kanalos@kanalos</code><button class="copy" type="button" data-copy="claude plugin install kanalos@kanalos">Kopírovat</button></div>
+    <p>Pro stahování dat a střih ještě pomocné nástroje. macOS: <code>brew install yt-dlp ffmpeg uv</code>. Windows: <code>winget install yt-dlp.yt-dlp Gyan.FFmpeg astral-sh.uv</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Pak tři kroky</h2>
+    <ol>
+      <li><code>/yt-start</code>: 10 minut povídání, vznikne bible kanálu.</li>
+      <li><code>/yt-viral</code>: 10 nápadů podložených daty.</li>
+      <li><code>/yt-video</code>: první video od nápadu po upload.</li>
+    </ol>
+    <p>Jak to celé používám já, budu každý týden ukazovat v sérii „Kanál od nuly s AI“ na YouTube.</p>
+    <p>Používáš jen claude.ai v prohlížeči? ZIPy jednotlivých skillů jsou v <a href="https://github.com/OKIUDLLA/kanalos/releases/latest">posledním vydání</a>.</p>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy');
+    var done = function () { var t = b.textContent; b.textContent = 'Zkopírováno'; setTimeout(function () { b.textContent = t; }, 1600); };
+    var pick = function () { var c = b.parentNode.querySelector('code'); var r = document.createRange(); r.selectNodeContents(c); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, pick); else pick();
+  });
+});
+</script>
+</body>
+</html>
