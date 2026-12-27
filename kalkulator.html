@@ -77,32 +77,37 @@
             <div class="card">
                 <h2>1. Typ projektu</h2>
                 <div class="option-group" id="projectType">
-                    <div class="option" data-value="landing" data-price="8000" data-days="5" onclick="selectOption('projectType',this)">
-                        <div class="name">Landing Page</div>
+                    <div class="option" data-value="landing" data-price="9900" data-days="9" data-pages="1" data-monthly="490" data-extra="3500" onclick="selectOption('projectType',this)">
+                        <div class="name">One page web</div>
                         <div class="desc">Jednostránkový web</div>
-                        <div class="price-tag">od 8 000 Kč</div>
+                        <div class="price-tag">9 900 Kč</div>
                     </div>
-                    <div class="option" data-value="web" data-price="20000" data-days="15" onclick="selectOption('projectType',this)">
+                    <div class="option" data-value="plus" data-price="16900" data-days="9" data-pages="3" data-monthly="490" data-extra="3500" onclick="selectOption('projectType',this)">
+                        <div class="name">Web do 3 stránek</div>
+                        <div class="desc">Menší vícestránkový web</div>
+                        <div class="price-tag">16 900 Kč</div>
+                    </div>
+                    <div class="option" data-value="web" data-price="29900" data-days="9" data-pages="6" data-monthly="990" data-extra="2000" onclick="selectOption('projectType',this)">
                         <div class="name">Firemní web</div>
-                        <div class="desc">Vícestránkový web</div>
-                        <div class="price-tag">od 20 000 Kč</div>
+                        <div class="desc">Až 6 stránek včetně textů</div>
+                        <div class="price-tag">29 900 Kč</div>
                     </div>
-                    <div class="option" data-value="eshop" data-price="35000" data-days="25" onclick="selectOption('projectType',this)">
+                    <div class="option" data-value="eshop" data-price="35000" data-days="25" data-pages="5" onclick="selectOption('projectType',this)">
                         <div class="name">E-shop</div>
                         <div class="desc">Online obchod</div>
                         <div class="price-tag">od 35 000 Kč</div>
                     </div>
-                    <div class="option" data-value="app" data-price="45000" data-days="30" onclick="selectOption('projectType',this)">
+                    <div class="option" data-value="app" data-price="45000" data-days="30" data-pages="5" onclick="selectOption('projectType',this)">
                         <div class="name">Webová aplikace</div>
                         <div class="desc">Vlastní SaaS / nástroj</div>
                         <div class="price-tag">od 45 000 Kč</div>
                     </div>
-                    <div class="option" data-value="automat" data-price="12000" data-days="10" onclick="selectOption('projectType',this)">
+                    <div class="option" data-value="automat" data-price="12000" data-days="10" data-pages="5" onclick="selectOption('projectType',this)">
                         <div class="name">Automatizace</div>
                         <div class="desc">Zefektivnění procesů</div>
                         <div class="price-tag">od 12 000 Kč</div>
                     </div>
-                    <div class="option" data-value="consult" data-price="5000" data-days="3" onclick="selectOption('projectType',this)">
+                    <div class="option" data-value="consult" data-price="5000" data-days="3" data-pages="5" onclick="selectOption('projectType',this)">
                         <div class="name">AI konzultace</div>
                         <div class="desc">Poradenství a strategie</div>
                         <div class="price-tag">od 5 000 Kč</div>
@@ -152,11 +157,6 @@
                         <div class="check-label"><div class="name">Google Analytics</div><div class="desc">Sledování návštěvnosti a konverzí</div></div>
                         <div class="check-price">+ 3 000 Kč</div>
                     </div>
-                    <div class="checkbox-item" onclick="toggleAddon(this)" data-price="4000" data-days="2">
-                        <input type="checkbox"><div class="check-box">✓</div>
-                        <div class="check-label"><div class="name">Kontaktní formulář</div><div class="desc">S notifikacemi a anti-spam ochranou</div></div>
-                        <div class="check-price">+ 4 000 Kč</div>
-                    </div>
                     <div class="checkbox-item" onclick="toggleAddon(this)" data-price="6000" data-days="3">
                         <input type="checkbox"><div class="check-box">✓</div>
                         <div class="check-label"><div class="name">CMS (správa obsahu)</div><div class="desc">Sami si upravíte texty a obrázky</div></div>
@@ -166,11 +166,6 @@
                         <input type="checkbox"><div class="check-box">✓</div>
                         <div class="check-label"><div class="name">Vícejazyčnost</div><div class="desc">Web ve dvou a více jazycích</div></div>
                         <div class="check-price">+ 8 000 Kč</div>
-                    </div>
-                    <div class="checkbox-item" onclick="toggleAddon(this)" data-price="3000" data-days="0">
-                        <input type="checkbox"><div class="check-box">✓</div>
-                        <div class="check-label"><div class="name">Měsíční podpora (3 měs.)</div><div class="desc">Opravy, aktualizace, drobné úpravy</div></div>
-                        <div class="check-price">+ 3 000 Kč</div>
                     </div>
                 </div>
             </div>
@@ -183,6 +178,7 @@
             </div>
             <div class="total-label">Orientační cena</div>
             <div class="total-price" id="totalPrice">— Kč</div>
+            <div class="time-est" id="monthly"></div>
             <div class="time-est" id="timeEst">Odhadovaná doba: — dní</div>
             <a href="mailto:o.kudlicka@gmail.com?subject=Popt%C3%A1vka%20z%20kalkul%C3%A1toru" class="btn-cta">Nezávazně poptat</a>
         </div>
@@ -198,7 +194,8 @@ const state = { projectType: null, designLevel: null, pages: 5, addons: [] };
 function selectOption(group, el) {
     document.querySelectorAll(`#${group} .option`).forEach(o => o.classList.remove('selected'));
     el.classList.add('selected');
-    state[group] = { price: +el.dataset.price, days: +el.dataset.days, name: el.querySelector('.name').textContent };
+    state[group] = { price: +el.dataset.price, days: +el.dataset.days, name: el.querySelector('.name').textContent, pages: +el.dataset.pages || 5, monthly: +el.dataset.monthly || 0, extra: +el.dataset.extra || 2000 };
+    if (group === 'projectType' && el.dataset.pages) { document.getElementById('pagesSlider').value = el.dataset.pages; updatePages(); return; }
     recalc();
 }
 
@@ -233,10 +230,10 @@ function recalc() {
         if (state.designLevel.price > 0) items.push({ label: 'Design: ' + state.designLevel.name, val: '+' + fmt(state.designLevel.price) });
     }
     // Extra pages cost
-    const basePages = state.projectType ? (state.projectType.name === 'Landing Page' ? 1 : 5) : 5;
+    const basePages = state.projectType ? state.projectType.pages : 5;
     const extraPages = Math.max(0, state.pages - basePages);
     if (extraPages > 0) {
-        const pageCost = extraPages * 2000;
+        const pageCost = extraPages * (state.projectType ? state.projectType.extra : 2000);
         total += pageCost;
         days += Math.ceil(extraPages * 0.5);
         items.push({ label: extraPages + ' extra stránek', val: '+' + fmt(pageCost) });
@@ -254,13 +251,14 @@ function recalc() {
         summaryEl.innerHTML = items.map(i => `<div class="summary-item"><span class="label">${i.label}</span><span class="val">${i.val}</span></div>`).join('');
     }
     document.getElementById('totalPrice').textContent = total > 0 ? fmt(total) : '— Kč';
-    document.getElementById('timeEst').textContent = days > 0 ? `Odhadovaná doba: ${days}–${days + 5} pracovních dní` : 'Odhadovaná doba: — dní';
+    document.getElementById('timeEst').textContent = days > 0 ? `Odhadovaná doba: ${days}–${days + 5} dní od zálohy a podkladů` : 'Odhadovaná doba: — dní';
+    document.getElementById('monthly').textContent = state.projectType && state.projectType.monthly ? `+ ${fmt(state.projectType.monthly)} měsíčně za hosting a správu` : '';
 }
 
 function fmt(n) { return n.toLocaleString('cs-CZ') + ' Kč'; }
 
 // Pre-select defaults
-document.querySelector('#projectType .option:nth-child(2)').click();
+document.querySelector('#projectType .option:first-child').click();
 document.querySelector('#designLevel .option:first-child').click();
 </script>
 <footer style="text-align:center;padding:20px;font-size:12px;color:#666;border-top:1px solid #eee;margin-top:40px;">

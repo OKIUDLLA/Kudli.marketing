@@ -157,6 +157,8 @@
         .price-card:hover { border-color:var(--dark); }
         .price-card.featured { border:2px solid var(--dark); }
         .price-badge { position:absolute; top:1rem; right:1rem; background:var(--dark); color:var(--bg); padding:0.2rem 0.75rem; border-radius:4px; font-size:0.68rem; font-weight:600; letter-spacing:0.5px; }
+        .price-monthly { font-size:0.9rem; color:var(--text-mid); margin-bottom:1.25rem; }
+        .price-note { max-width:760px; margin:1.5rem auto 0; font-size:0.9rem; line-height:1.6; color:var(--text-mid); text-align:center; }
         .price-card h3 { font-size:1.1rem; font-weight:700; margin-bottom:0.25rem; }
         .price-amount { font-size:2rem; font-weight:800; color:var(--dark); margin:0.75rem 0; letter-spacing:-0.03em; }
         .price-features { list-style:none; margin:1.25rem 0; }
@@ -246,11 +248,11 @@
 <!-- STATS -->
 <div class="stats-bar">
     <div class="inner">
-        <div class="stat"><h3>3</h3><p>Weby pro klienty</p></div>
+        <div class="stat"><h3>9&nbsp;900&nbsp;Kč</h3><p>One page web na klíč</p></div>
         <div class="stat"><h3>0&nbsp;Kč</h3><p>Ukázka webu předem</p></div>
         <div class="stat"><h3>24&nbsp;h</h3><p>Odpověď na poptávku</p></div>
     </div>
-    <p class="stats-refs">Weby pro: <a href="https://kudlazbrna.netlify.app/" target="_blank" rel="noopener">Kudla&nbsp;z&nbsp;Brna</a> · <a href="https://johnnycurbes.cz/" target="_blank" rel="noopener">Johnny&nbsp;Čurbes</a> · <a href="https://jistybyt.cz/" target="_blank" rel="noopener">RealityX</a></p>
+    <p class="stats-refs">Weby pro: <a href="https://kudlazbrna.netlify.app/" target="_blank" rel="noopener">Kudla&nbsp;z&nbsp;Brna</a> · <a href="https://johnnycurbes.cz/" target="_blank" rel="noopener">Johnny&nbsp;Čurbes</a></p>
 </div>
 
 <!-- SLUŽBY -->
@@ -294,17 +296,6 @@
         <div class="carousel-wrap" id="carousel">
             <div class="carousel-track" id="carouselTrack">
                 <div class="carousel-slide">
-                    <a href="https://jistybyt.cz/" target="_blank" rel="noopener noreferrer">
-                        <div class="carousel-img"><img src="img/portfolio/realityx.jpg" alt="RealityX — realitní platforma"></div>
-                        <div class="carousel-info">
-                            <h3>RealityX — realitní platforma s AI</h3>
-                            <p>Reality bez nečitelných inzerátů. AI vyhledávání v přirozeném jazyce, AVM ocenění, BankID ověření majitelů a kalkulačka hypoték napojená na živé ČNB sazby.</p>
-                            <div class="carousel-tags"><span>Reality</span><span>AI</span><span>BankID</span></div>
-                            <span class="carousel-visit">Navštívit web &#8599;</span>
-                        </div>
-                    </a>
-                </div>
-                <div class="carousel-slide">
                     <a href="https://kudlazbrna.netlify.app/" target="_blank" rel="noopener noreferrer">
                         <div class="carousel-img"><img src="img/portfolio/kudlazbrna.jpg" alt="Kudla z Brna — web písničkáře"></div>
                         <div class="carousel-info">
@@ -322,6 +313,17 @@
                             <h3>Johnny Čurbes — kapela z Přerova</h3>
                             <p>Web pro čtyřčlennou pop-punkovou kapelu. Hudba, koncerty, klipy a fotky z vystoupení.</p>
                             <div class="carousel-tags"><span>Hudba</span><span>Kapela</span><span>Koncerty</span></div>
+                            <span class="carousel-visit">Navštívit web &#8599;</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://jistybyt.cz/" target="_blank" rel="noopener noreferrer">
+                        <div class="carousel-img"><img src="img/portfolio/realityx.jpg" alt="RealityX — realitní platforma"></div>
+                        <div class="carousel-info">
+                            <h3>RealityX — můj vlastní projekt</h3>
+                            <p>Realitní platforma s AI. Reality bez nečitelných inzerátů. AI vyhledávání v přirozeném jazyce, AVM ocenění, BankID ověření majitelů a kalkulačka hypoték napojená na živé ČNB sazby.</p>
+                            <div class="carousel-tags"><span>Vlastní projekt</span><span>Reality</span><span>AI</span></div>
                             <span class="carousel-visit">Navštívit web &#8599;</span>
                         </div>
                     </a>
@@ -366,7 +368,7 @@
             <div class="step">
                 <div class="step-num">03</div>
                 <h3>Realizace</h3>
-                <p>Průběžně ukazuji pokrok. Iterujeme, dokud nejste 100% spokojeni.</p>
+                <p>Průběžně ukazuji pokrok. V ceně webu máte dvě kola úprav.</p>
             </div>
             <div class="step">
                 <div class="step-num">04</div>
@@ -381,44 +383,52 @@
 <section id="cenik">
     <div class="section-inner">
         <div class="section-label">Ceník</div>
-        <h2 class="section-title">Orientační ceník</h2>
-        <p class="section-subtitle">Transparentní ceny. <a href="kalkulator.html" style="color:var(--dark);font-weight:600;text-decoration:underline;">Spočítejte si cenu &rarr;</a></p>
+        <h2 class="section-title">Web, hosting a správa v jednom</h2>
+        <p class="section-subtitle">Nemusíte nic skládat sami jako u webových stavebnic. Web postavím, spustím a dál se o něj starám. <a href="kalkulator.html" style="color:var(--dark);font-weight:600;text-decoration:underline;">Spočítejte si cenu &rarr;</a></p>
         <div class="pricing-grid">
-            <div class="price-card">
-                <h3>Landing Page</h3>
-                <div class="price-amount">od 8 000 Kč</div>
-                <ul class="price-features">
-                    <li>Moderní responzivní design</li>
-                    <li>SEO optimalizace</li>
-                    <li>Kontaktní formulář</li>
-                    <li>Dodání do 5 dnů</li>
-                </ul>
-                <a href="onboarding.html" class="btn btn-primary" style="width:100%;text-align:center;">Poptat</a>
-            </div>
             <div class="price-card featured">
-                <div class="price-badge">Nejpopulárnější</div>
-                <h3>Firemní web</h3>
-                <div class="price-amount">od 20 000 Kč</div>
+                <div class="price-badge">Pro živnostníky a malé firmy</div>
+                <h3>One page web</h3>
+                <div class="price-amount">9&nbsp;900&nbsp;Kč</div>
+                <p class="price-monthly">+ 490&nbsp;Kč měsíčně za hosting a správu</p>
                 <ul class="price-features">
-                    <li>Vícestránkový web na míru</li>
-                    <li>Napojení na analytics</li>
-                    <li>Změny textů a fotek udělám za vás</li>
-                    <li>3 měsíce podpory zdarma</li>
+                    <li>Jednostránkový web</li>
+                    <li>Mobilní verze</li>
+                    <li>Kontaktní formulář</li>
+                    <li>Hosting a SSL nastavím za vás</li>
+                    <li>Hotovo do 14 dnů</li>
                 </ul>
                 <a href="onboarding.html" class="btn btn-primary" style="width:100%;text-align:center;">Poptat</a>
             </div>
             <div class="price-card">
-                <h3>Automatizace</h3>
-                <div class="price-amount">od 5 000 Kč</div>
+                <h3>Web do 3 stránek</h3>
+                <div class="price-amount">16&nbsp;900&nbsp;Kč</div>
+                <p class="price-monthly">+ 490&nbsp;Kč měsíčně za hosting a správu</p>
                 <ul class="price-features">
-                    <li>Analýza procesů</li>
-                    <li>Návrh automatizace</li>
-                    <li>Implementace & testování</li>
-                    <li>Zaškolení týmu</li>
+                    <li>Až 3 stránky</li>
+                    <li>Mobilní verze</li>
+                    <li>Kontaktní formulář</li>
+                    <li>Hosting a SSL nastavím za vás</li>
+                    <li>Hotovo do 14 dnů</li>
+                </ul>
+                <a href="onboarding.html" class="btn btn-primary" style="width:100%;text-align:center;">Poptat</a>
+            </div>
+            <div class="price-card">
+                <h3>Firemní web</h3>
+                <div class="price-amount">29&nbsp;900&nbsp;Kč</div>
+                <p class="price-monthly">+ 990&nbsp;Kč měsíčně za hosting a správu</p>
+                <ul class="price-features">
+                    <li>Až 6 stránek</li>
+                    <li>Mobilní verze a kontaktní formulář</li>
+                    <li>Texty napíšu já, fotky dodáte vy</li>
+                    <li>Základní SEO</li>
+                    <li>Hotovo do 14 dnů</li>
                 </ul>
                 <a href="onboarding.html" class="btn btn-primary" style="width:100%;text-align:center;">Poptat</a>
             </div>
         </div>
+        <p class="price-note"><strong>Co je ve správě:</strong> provoz webu na hostingu, zabezpečení (SSL), zálohy, dohled a drobné úpravy textů a fotek do 30 minut měsíčně. Vypovědět ji můžete s měsíční lhůtou a soubory webu vám předám.</p>
+        <p class="price-note">Termín běží od zaplacení zálohy 50&nbsp;% a dodání podkladů. V ceně jsou dvě kola úprav. Doménu si registrujete na sebe, její poplatek v ceně není. Nejsem plátce DPH, ceny jsou konečné. E-shop, automatizaci nebo AI řešení nacením podle rozsahu.</p>
         <p class="section-subtitle" style="margin-top:2rem;text-align:center;">Nevíte, jestli do toho jít? <a href="ukazka-zdarma.html" style="color:var(--dark);font-weight:600;text-decoration:underline;">Připravím vám ukázku webu zdarma &rarr;</a></p>
     </div>
 </section>
@@ -429,6 +439,10 @@
     <p>Ozvěte se mi a probereme váš projekt</p>
     <a href="onboarding.html" class="btn btn-light">Zarezervovat konzultaci</a>
     <div class="contact-grid">
+        <div class="contact-item">
+            <p>Telefon</p>
+            <a href="tel:+420608941687">608&nbsp;941&nbsp;687</a>
+        </div>
         <div class="contact-item">
             <p>Email</p>
             <a href="mailto:o.kudlicka@gmail.com">o.kudlicka@gmail.com</a>

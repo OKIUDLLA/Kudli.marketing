@@ -135,7 +135,7 @@ textarea{min-height:100px;resize:vertical}
         <div class="option-card" data-value="web" onclick="selectOption(this,'projectType')">
           <div class="icon">🌐</div>
           <div class="name">Web na míru</div>
-          <div class="price">od 8 000 Kč</div>
+          <div class="price">od 16 900 Kč</div>
         </div>
         <div class="option-card" data-value="eshop" onclick="selectOption(this,'projectType')">
           <div class="icon">🛒</div>
@@ -154,8 +154,8 @@ textarea{min-height:100px;resize:vertical}
         </div>
         <div class="option-card" data-value="landing" onclick="selectOption(this,'projectType')">
           <div class="icon">📄</div>
-          <div class="name">Landing page</div>
-          <div class="price">od 8 000 Kč</div>
+          <div class="name">One page web</div>
+          <div class="price">9 900 Kč</div>
         </div>
         <div class="option-card" data-value="konzultace" onclick="selectOption(this,'projectType')">
           <div class="icon">💡</div>
@@ -215,7 +215,7 @@ textarea{min-height:100px;resize:vertical}
         <label><input type="checkbox" value="copywriting"> Copywriting textů (+4 000 Kč)</label>
         <label><input type="checkbox" value="design"> Grafický návrh na míru (+8 000 Kč)</label>
         <label><input type="checkbox" value="cms"> Správa obsahu (CMS) (+6 000 Kč)</label>
-        <label><input type="checkbox" value="podpora"> Měsíční podpora a údržba (+3 000 Kč/měs)</label>
+        <label><input type="checkbox" value="podpora"> Hosting a správa webu (od 490 Kč/měs)</label>
         <label><input type="checkbox" value="skoleni"> Zaškolení obsluhy (+2 000 Kč)</label>
       </div>
       <label>Odkaz na současný web (pokud máte)</label>
@@ -328,7 +328,7 @@ function selectOption(el, group) {
   selections[group] = el.dataset.value;
 }
 
-const typeNames = { web:'Web na míru', eshop:'E-shop', automatizace:'Automatizace', ai:'AI řešení', landing:'Landing page', konzultace:'Konzultace' };
+const typeNames = { web:'Web na míru', eshop:'E-shop', automatizace:'Automatizace', ai:'AI řešení', landing:'One page web', konzultace:'Konzultace' };
 const budgetNames = { 'do-10k':'Do 10 000 Kč', '10-25k':'10–25 000 Kč', '25-50k':'25–50 000 Kč', '50-100k':'50–100 000 Kč', '100k+':'Nad 100 000 Kč', nevim:'Bez představy' };
 const deadlineNames = { asap:'Co nejdříve', mesic:'Do 1 měsíce', '3mesice':'Do 3 měsíců', 'bez-spechu':'Bez spěchu' };
 
