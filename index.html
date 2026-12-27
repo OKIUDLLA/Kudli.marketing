@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weby pro živnostníky a malé firmy — Kudli. marketing</title>
     <meta name="description" content="Web na klíč pro živnostníky a malé firmy od 9 900 Kč, hosting a správa od 490 Kč měsíčně. Ukázku nového webu připravím zdarma. Brno.">
-    <meta name="keywords" content="freelancer, webový vývoj, automatizace, AI, Brno, weby na míru, e-shop, chatbot, landing page, SEO">
+    <meta name="keywords" content="weby pro živnostníky, weby pro malé firmy, one page web, redesign webu, hosting a správa webu, Brno">
     <meta name="author" content="Kudli. marketing">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.kudlimarketing.cz/">
@@ -28,11 +28,11 @@
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "Kudli. marketing",
-      "description": "Webový vývoj, automatizace procesů a AI řešení pro firmy",
+      "description": "Weby, hosting a správa webů pro živnostníky a malé firmy",
       "email": "o.kudlicka@gmail.com",
       "url": "https://www.kudlimarketing.cz/",
       "areaServed": "CZ",
-      "serviceType": ["Webový vývoj", "Automatizace", "AI řešení", "Data analytika"]
+      "serviceType": ["Tvorba webů", "Redesign webů", "Hosting a správa webů", "Aplikace na míru"]
     }
     </script>
     <style>
@@ -111,14 +111,15 @@
         .carousel-slide a { display:block; text-decoration:none; color:inherit; }
         .carousel-img { position:relative; width:100%; aspect-ratio:16/9; overflow:hidden; background:var(--bg-alt); }
         .carousel-img img { width:100%; height:100%; object-fit:cover; object-position:top center; }
-        .carousel-info { position:absolute; bottom:0; left:0; right:0; padding:3rem 2.5rem 2rem; background:linear-gradient(0deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.45) 60%, transparent 100%); color:#fff; }
+        .carousel-info { padding:1.75rem 2.5rem 2rem; background:var(--dark); color:#fff; }
+        .carousel-slide, .carousel-slide a { background:var(--dark); }
         .carousel-info h3 { font-size:1.3rem; font-weight:700; margin-bottom:0.35rem; letter-spacing:-0.01em; }
         .carousel-info p { font-size:0.9rem; opacity:0.85; line-height:1.6; max-width:600px; }
         .carousel-tags { display:flex; gap:0.4rem; margin-top:0.7rem; flex-wrap:wrap; }
         .carousel-tags span { background:rgba(255,255,255,0.18); backdrop-filter:blur(6px); padding:0.2rem 0.6rem; border-radius:4px; font-size:0.72rem; color:rgba(255,255,255,0.9); font-weight:500; }
         .carousel-visit { display:inline-block; margin-top:1rem; padding:0.5rem 1.4rem; background:#fff; color:var(--dark); border-radius:8px; font-size:0.82rem; font-weight:600; transition:transform 0.2s, box-shadow 0.2s; }
         .carousel-visit:hover { transform:translateY(-1px); box-shadow:0 4px 16px rgba(0,0,0,0.2); }
-        .carousel-btn { position:absolute; top:50%; transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:none; background:rgba(255,255,255,0.92); backdrop-filter:blur(8px); color:var(--dark); font-size:1.1rem; cursor:pointer; z-index:3; display:flex; align-items:center; justify-content:center; transition:background 0.2s, transform 0.2s; box-shadow:0 2px 12px rgba(0,0,0,0.1); }
+        .carousel-btn { position:absolute; top:min(calc((100vw - 4rem) * 9 / 32), 309px); transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:none; background:rgba(255,255,255,0.92); backdrop-filter:blur(8px); color:var(--dark); font-size:1.1rem; cursor:pointer; z-index:3; display:flex; align-items:center; justify-content:center; transition:background 0.2s, transform 0.2s; box-shadow:0 2px 12px rgba(0,0,0,0.1); }
         .carousel-btn:hover { background:#fff; transform:translateY(-50%) scale(1.08); }
         .carousel-btn.prev { left:1rem; }
         .carousel-btn.next { right:1rem; }
@@ -219,7 +220,6 @@
             footer .inner { flex-direction:column; text-align:center; }
             footer .links { justify-content:center; }
         }
-            .apps { padding-top:0; }
         .apps-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem; }
         .app-card { background:var(--white); border:1px solid var(--border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
         .app-card img { display:block; width:100%; height:auto; border-bottom:1px solid var(--border); }
@@ -233,10 +233,9 @@
         .app-prices strong { display:block; font-size:1rem; margin-bottom:0.35rem; }
         .app-prices span { font-size:0.9rem; line-height:1.6; color:var(--text-mid); }
         @media (max-width:640px) { .apps-grid, .app-prices { grid-template-columns:1fr; } }
-        /* mobil: popis projektu pod obrázkem, aby se nic neuřízlo */
+        /* popis projektu je pod obrázkem, aby se nic neuřízlo ani nepřekrývalo */
         @media (max-width:768px) {
-            .carousel-info { position:static; background:var(--dark); padding:1.25rem 1.25rem 1.5rem; }
-            .carousel-slide, .carousel-slide a { background:var(--dark); }
+            .carousel-info { padding:1.25rem 1.25rem 1.5rem; }
             .carousel-btn { top:calc((100vw - 3rem) * 9 / 32); }
         }
 </style>
@@ -261,6 +260,7 @@
         <ul>
             <li><a href="#sluzby">Služby</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#o-mne">O mně</a></li>
             <li><a href="#aplikace">Aplikace</a></li>
             <li><a href="ukazka-zdarma.html">Ukázka zdarma</a></li>
             <li><a href="#cenik">Ceník</a></li>
@@ -287,27 +287,27 @@
     <div class="section-inner">
         <div class="section-label">Služby</div>
         <h2 class="section-title">Co pro vás mohu udělat</h2>
-        <p class="section-subtitle">Komplexní digitální služby pro váš byznys</p>
+        <p class="section-subtitle">Web od prvního návrhu až po každodenní provoz</p>
         <div class="services-grid">
             <div class="service-card">
                 <div class="service-icon">&#9672;</div>
-                <h3>Webové stránky & e-shopy</h3>
-                <p>Moderní, responzivní weby a e-shopy na míru. Od landing pages po komplexní webové aplikace.</p>
+                <h3>Nový web</h3>
+                <p>Jedna přehledná stránka, nebo víc podle potřeby. Zákazník hned najde, co děláte, kde jste a jak se vám ozvat.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#8635;</div>
+                <h3>Předělání starého webu</h3>
+                <p>Máte web, který už nevypadá dobře nebo se na mobilu špatně čte? Udělám z něj nový a důležité informace zachovám.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">&#9881;</div>
-                <h3>Automatizace procesů</h3>
-                <p>Ušetřím vám hodiny práce automatizací opakovaných úkolů — reporty, emaily, zpracování dat.</p>
+                <h3>Hosting a správa</h3>
+                <p>Postarám se o provoz, zálohy a drobné úpravy. Změnila se otevírací doba nebo cena? Stačí mi napsat.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">&#9636;</div>
-                <h3>Analýza dat & reporting</h3>
-                <p>Přeměním vaše data v akční poznatky. Dashboardy, vizualizace, pravidelné reporty.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">&#9733;</div>
-                <h3>AI konzultace</h3>
-                <p>Poradím vám, jak ve firmě efektivně využít umělou inteligenci a ušetřit čas i peníze.</p>
+                <h3>Jednoduchá aplikace</h3>
+                <p>Když papíry a tabulky přestanou stačit, udělám vám nástroj přesně na to, co potřebujete.</p>
             </div>
         </div>
     </div>
@@ -372,6 +372,21 @@
         </div>
         <div class="carousel-dots" id="carouselDots"></div>
         <div class="carousel-counter" id="carouselCounter"></div>
+    </div>
+</section>
+
+<!-- O MNĚ -->
+<section class="process" id="o-mne">
+    <div class="section-inner about-grid">
+        <img src="ondra.jpg" width="800" height="1000" loading="lazy" alt="Ondřej Kudlička">
+        <div>
+        <div class="section-label">O mně</div>
+        <h2 class="section-title">Jsem Ondra z Brna</h2>
+        <div class="about-text">
+            <p>Roky pracuju v gastru, takže vím, jak málo času má malý podnik a co od webu doopravdy potřebuje. Tři roky se věnuju AI a vlastním projektům a dnes z toho dělám weby pro živnostníky a malé firmy.</p>
+            <p>Nejsem agentura, takže se každému projektu věnuju osobně, od návrhu až po správu. Mám rodinu a jsem tady, takže nezmizím, když budete něco potřebovat.</p>
+        </div>
+        </div>
     </div>
 </section>
 
@@ -506,21 +521,6 @@
         <p class="price-note"><strong>Co je ve správě:</strong> provoz webu na hostingu, zabezpečení (SSL), zálohy, dohled a drobné úpravy textů a fotek do 30 minut měsíčně. Vypovědět ji můžete s měsíční lhůtou a soubory webu vám předám.</p>
         <p class="price-note">Termín běží od zaplacení zálohy 50&nbsp;% a dodání podkladů. V ceně jsou dvě kola úprav. Doménu si registrujete na sebe, její poplatek v ceně není. Nejsem plátce DPH, ceny jsou konečné. E-shop, automatizaci nebo AI řešení nacením podle rozsahu.</p>
         <p class="section-subtitle" style="margin-top:2rem;text-align:center;">Nevíte, jestli do toho jít? <a href="ukazka-zdarma.html" style="color:var(--dark);font-weight:600;text-decoration:underline;">Připravím vám ukázku webu zdarma &rarr;</a></p>
-    </div>
-</section>
-
-<!-- O MNĚ -->
-<section class="process" id="o-mne">
-    <div class="section-inner about-grid">
-        <img src="ondra.jpg" width="800" height="1000" loading="lazy" alt="Ondřej Kudlička">
-        <div>
-        <div class="section-label">O mně</div>
-        <h2 class="section-title">Jsem Ondra z Brna</h2>
-        <div class="about-text">
-            <p>Roky pracuju v gastru, takže vím, jak málo času má malý podnik a co od webu doopravdy potřebuje. Tři roky se věnuju AI a vlastním projektům a dnes z toho dělám weby pro živnostníky a malé firmy.</p>
-            <p>Nejsem agentura, takže se každému projektu věnuju osobně, od návrhu až po správu. Mám rodinu a jsem tady, takže nezmizím, když budete něco potřebovat.</p>
-        </div>
-        </div>
     </div>
 </section>
 
