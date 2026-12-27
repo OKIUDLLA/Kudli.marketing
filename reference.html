@@ -157,7 +157,7 @@ select option{background:var(--card);color:var(--text);border:1px solid #DDD9D0}
 
      <div class="form-section">
        <label>Vaše reference *</label>
-       <div class="hint">Popište svou zkušenost se spoluprací — co se vám líbilo, jaký byl výsledek...</div>
+       <div class="hint">Napište, jaká spolupráce doopravdy byla. Klidně i to, co se nepovedlo.</div>
        <textarea id="refText" placeholder="Napište pár vět o naší spolupráci..." oninput="updatePreview()"></textarea>
        <div class="prompts">
          <div class="prompt-chip" onclick="addPrompt('Komunikace byla skvělá, vždy včasná odpověď.')">💬 Komunikace</div>
@@ -174,8 +174,13 @@ select option{background:var(--card);color:var(--text);border:1px solid #DDD9D0}
      </div>
 
      <div class="checkbox-row">
-       <input type="checkbox" id="refPermission" checked>
+       <input type="checkbox" id="refPermission">
        <label for="refPermission">Souhlasím se zobrazením mé reference na webu a v marketingových materiálech Kudli. marketing</label>
+     </div>
+
+     <div class="checkbox-row">
+       <input type="checkbox" id="refDiscount">
+       <label for="refDiscount">Dostal/a jsem slevu za to, že referenci napíšu (uvedu to u ní)</label>
      </div>
 
      <div class="checkbox-row">
@@ -297,6 +302,7 @@ function submitReference() {
    `"${text}"`,
    best ? `\nNejvíc se líbilo: ${best}` : '',
    `\nSouhlas se zobrazením: ANO`,
+   `Sleva výměnou za referenci: ${document.getElementById('refDiscount').checked ? 'ANO, uvést u reference' : 'NE'}`,
    wantsPhoto ? `Souhlas s fotkou: ANO (pošle emailem)` : `Souhlas s fotkou: NE`,
    `\n--- Odesláno z referenčního formuláře ---`
  ].filter(Boolean).join('\n');
