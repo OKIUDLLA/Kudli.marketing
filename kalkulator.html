@@ -59,13 +59,15 @@
         .layout{display:grid;grid-template-columns:1fr 340px;gap:2rem;align-items:start;}
         .disclaimer{text-align:center;color:var(--gray);font-size:0.85rem;margin-top:2rem;font-style:italic;}
         @media(max-width:800px){.layout{grid-template-columns:1fr;}.summary{position:static;}}
-    </style>
+    .config,.summary{min-width:0}
+@media(max-width:480px){.option-group{grid-template-columns:1fr!important}}
+</style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kudli. marketing","item":"https://www.kudlimarketing.cz/"},{"@type":"ListItem","position":2,"name":"Nástroje","item":"https://www.kudlimarketing.cz/nastroje.html"},{"@type":"ListItem","position":3,"name":"Cenový kalkulátor"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kudli. marketing","item":"https://www.kudlimarketing.cz/"},{"@type":"ListItem","position":2,"name":"Cenový kalkulátor"}]}
 </script>
 </head>
 <body>
-<a href="index.html" style="display:inline-flex;align-items:center;gap:0.5rem;color:rgba(255,255,255,0.5);text-decoration:none;font-size:0.9rem;padding:1.5rem;transition:color 0.3s">← Zpět na hlavní stránku</a>
+<a href="index.html" style="display:inline-flex;align-items:center;gap:0.5rem;color:#1A1A1A;text-decoration:none;font-size:0.9rem;padding:1.5rem;transition:color 0.3s">← Zpět na hlavní stránku</a>
 <div class="container">
     <header>
         <h1>Kolik bude stát váš projekt?</h1>
@@ -97,9 +99,14 @@
                         <div class="desc">Online obchod</div>
                         <div class="price-tag">od 35 000 Kč</div>
                     </div>
+                    <div class="option" data-value="smallapp" data-price="15000" data-days="15" data-pages="5" onclick="selectOption('projectType',this)">
+                        <div class="name">Jednoduchá aplikace</div>
+                        <div class="desc">Bez přihlašování a databáze</div>
+                        <div class="price-tag">od 15 000 Kč</div>
+                    </div>
                     <div class="option" data-value="app" data-price="45000" data-days="30" data-pages="5" onclick="selectOption('projectType',this)">
                         <div class="name">Webová aplikace</div>
-                        <div class="desc">Vlastní SaaS / nástroj</div>
+                        <div class="desc">S přihlášením a daty, provoz od 990 Kč měsíčně</div>
                         <div class="price-tag">od 45 000 Kč</div>
                     </div>
                     <div class="option" data-value="automat" data-price="12000" data-days="10" data-pages="5" onclick="selectOption('projectType',this)">

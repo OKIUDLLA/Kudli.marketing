@@ -134,7 +134,7 @@ textarea{min-height:100px;resize:vertical}
       <div class="option-grid" id="projectType">
         <div class="option-card" data-value="web" onclick="selectOption(this,'projectType')">
           <div class="icon">🌐</div>
-          <div class="name">Web na míru</div>
+          <div class="name">Web s více stránkami</div>
           <div class="price">od 16 900 Kč</div>
         </div>
         <div class="option-card" data-value="eshop" onclick="selectOption(this,'projectType')">
@@ -328,7 +328,7 @@ function selectOption(el, group) {
   selections[group] = el.dataset.value;
 }
 
-const typeNames = { web:'Web na míru', eshop:'E-shop', automatizace:'Automatizace', ai:'AI řešení', landing:'One page web', konzultace:'Konzultace' };
+const typeNames = { web:'Web s více stránkami', eshop:'E-shop', automatizace:'Automatizace', ai:'AI řešení', landing:'One page web', konzultace:'Konzultace' };
 const budgetNames = { 'do-10k':'Do 10 000 Kč', '10-25k':'10–25 000 Kč', '25-50k':'25–50 000 Kč', '50-100k':'50–100 000 Kč', '100k+':'Nad 100 000 Kč', nevim:'Bez představy' };
 const deadlineNames = { asap:'Co nejdříve', mesic:'Do 1 měsíce', '3mesice':'Do 3 měsíců', 'bez-spechu':'Bez spěchu' };
 

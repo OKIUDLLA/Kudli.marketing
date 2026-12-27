@@ -13,15 +13,6 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.kudlimarketing.cz/demo/demo-reality.html">
     <link rel="canonical" href="https://www.kudlimarketing.cz/demo/demo-reality.html">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "name": "BydlímTu Reality",
-  "url": "https://www.kudlimarketing.cz/demo/demo-reality.html",
-  "description": "Demo realitní web — ukázka z portfolia Kudli. marketing"
-}
-</script>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * {
@@ -1214,27 +1205,6 @@
         </div>
     </section>
 
-    <section class="stats-section">
-        <div class="stats-container">
-            <div class="stat-item">
-                <div class="stat-number" data-count="250">250+</div>
-                <div class="stat-label">Nemovitostí v nabídce</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="98">98%</div>
-                <div class="stat-label">Spokojených klientů</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="15">15</div>
-                <div class="stat-label">Let na trhu</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="50">50+</div>
-                <div class="stat-label">Profesionálních makléřů</div>
-            </div>
-        </div>
-    </section>
-
     <section class="properties-section" id="properties">
         <h2 class="section-title">Doporučené nemovitosti</h2>
         <div class="properties-grid" id="propertiesGrid">
@@ -1315,7 +1285,6 @@
                 <ul>
                     <li><a href="#about">O společnosti</a></li>
                     <li><a href="#team">Náš tým</a></li>
-                    <li><a href="#reviews">Recenze</a></li>
                     <li><a href="#blog">Blog</a></li>
                 </ul>
             </div>
@@ -1707,7 +1676,7 @@
             });
         }, observerOptions);
 
-        observer.observe(document.querySelector('.stats-container'));
+        if (document.querySelector('.stats-container')) observer.observe(document.querySelector('.stats-container'));
 
         // Initialize
         renderProperties();

@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kudli. marketing — Webový vývoj, Automatizace & AI řešení</title>
-    <meta name="description" content="Freelancer specializující se na webový vývoj, automatizaci procesů a AI řešení pro firmy. Moderní weby, e-shopy, chatboti a datová analytika. Brno, Česká republika.">
+    <title>Weby pro živnostníky a malé firmy — Kudli. marketing</title>
+    <meta name="description" content="Web na klíč pro živnostníky a malé firmy od 9 900 Kč, hosting a správa od 490 Kč měsíčně. Ukázku nového webu připravím zdarma. Brno.">
     <meta name="keywords" content="freelancer, webový vývoj, automatizace, AI, Brno, weby na míru, e-shop, chatbot, landing page, SEO">
     <meta name="author" content="Kudli. marketing">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.kudlimarketing.cz/">
-    <meta property="og:title" content="Kudli. marketing — Webový vývoj, Automatizace & AI řešení">
-    <meta property="og:description" content="Pomáhám firmám růst díky technologiím. Weby na míru, automatizace procesů, AI chatboti a datová analytika.">
+    <meta property="og:title" content="Weby pro živnostníky a malé firmy — Kudli. marketing">
+    <meta property="og:description" content="Web na klíč od 9 900 Kč, hosting a správa od 490 Kč měsíčně. Ukázka nového webu zdarma.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.kudlimarketing.cz/">
     <meta property="og:locale" content="cs_CZ">
@@ -20,8 +20,8 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kudli. marketing — Webový vývoj & Automatizace">
-    <meta name="twitter:description" content="Freelancer specializující se na weby, automatizaci a AI řešení pro firmy.">
+    <meta name="twitter:title" content="Weby pro živnostníky a malé firmy — Kudli. marketing">
+    <meta name="twitter:description" content="Web na klíč od 9 900 Kč, hosting a správa od 490 Kč měsíčně.">
     <meta name="twitter:image" content="https://www.kudlimarketing.cz/og-image.png">
     <script type="application/ld+json">
     {
@@ -56,7 +56,7 @@
         .hero { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:2rem 2rem 6rem; text-align:center; position:relative; }
         .hero-logo { margin-bottom:0.5rem; }
         .hero-logo img { height:450px; }
-        .hero h1 { font-size:clamp(1rem, 1.8vw, 1.2rem); font-weight:400; line-height:1.8; margin-bottom:1rem; color:var(--text-light); max-width:420px; letter-spacing:0.02em; }
+        .hero h1 { font-size:clamp(1rem, 1.8vw, 1.2rem); font-weight:400; line-height:1.8; margin-bottom:1rem; color:var(--text-mid); max-width:420px; letter-spacing:0.02em; }
         .hero .cta { display:inline-flex; gap:1rem; flex-wrap:wrap; justify-content:center; }
         .btn { display:inline-block; padding:0.85rem 2.2rem; border-radius:6px; text-decoration:none; font-weight:600; font-size:0.88rem; transition:all 0.3s; cursor:pointer; border:none; letter-spacing:0.02em; white-space:nowrap; }
         .btn-primary { background:var(--dark); color:var(--bg); }
@@ -156,7 +156,7 @@
         .price-card { background:var(--white); padding:2.5rem; border-radius:12px; border:1px solid var(--border); position:relative; transition:border-color 0.3s; }
         .price-card:hover { border-color:var(--dark); }
         .price-card.featured { border:2px solid var(--dark); }
-        .price-badge { position:absolute; top:1rem; right:1rem; background:var(--dark); color:var(--bg); padding:0.2rem 0.75rem; border-radius:4px; font-size:0.68rem; font-weight:600; letter-spacing:0.5px; }
+        .price-badge { position:absolute; top:-0.75rem; left:2.5rem; background:var(--dark); color:var(--bg); padding:0.2rem 0.75rem; border-radius:4px; font-size:0.68rem; font-weight:600; letter-spacing:0.5px; }
         .price-monthly { font-size:0.9rem; color:var(--text-mid); margin-bottom:1.25rem; }
         .price-note { max-width:760px; margin:1.5rem auto 0; font-size:0.9rem; line-height:1.6; color:var(--text-mid); text-align:center; }
         .price-card h3 { font-size:1.1rem; font-weight:700; margin-bottom:0.25rem; }
@@ -214,14 +214,34 @@
             footer .inner { flex-direction:column; text-align:center; }
             footer .links { justify-content:center; }
         }
-    </style>
+            .apps { padding-top:0; }
+        .apps-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem; }
+        .app-card { background:var(--white); border:1px solid var(--border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+        .app-card img { display:block; width:100%; height:auto; border-bottom:1px solid var(--border); }
+        .app-info { padding:1.5rem; display:flex; flex-direction:column; flex:1; }
+        .app-info h3 { font-size:1.1rem; font-weight:700; margin-bottom:0.4rem; }
+        .app-info p { font-size:0.92rem; line-height:1.6; color:var(--text-mid); }
+        .app-foot { margin-top:auto; padding-top:1rem; font-size:0.85rem; font-weight:600; }
+        .app-foot a { color:var(--dark); text-decoration:underline; text-underline-offset:3px; }
+        .app-prices { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem; margin-top:2rem; }
+        .app-prices > div { border-top:2px solid var(--dark); padding-top:1rem; }
+        .app-prices strong { display:block; font-size:1rem; margin-bottom:0.35rem; }
+        .app-prices span { font-size:0.9rem; line-height:1.6; color:var(--text-mid); }
+        @media (max-width:640px) { .apps-grid, .app-prices { grid-template-columns:1fr; } }
+        /* mobil: popis projektu pod obrázkem, aby se nic neuřízlo */
+        @media (max-width:768px) {
+            .carousel-info { position:static; background:var(--dark); padding:1.25rem 1.25rem 1.5rem; }
+            .carousel-slide, .carousel-slide a { background:var(--dark); }
+            .carousel-btn { top:calc((100vw - 3rem) * 9 / 32); }
+        }
+</style>
 </head>
 <body>
 
 <!-- HERO — full screen, logo centered -->
 <section class="hero">
     <div class="hero-logo"><img src="logo.svg" alt="Kudli. marketing"></div>
-    <h1>Vytvářím weby, automatizuji procesy<br>a analyzuji data pro váš byznys</h1>
+    <h1>Weby pro živnostníky a malé firmy.<br>Postavím je, spustím a starám se o ně.</h1>
     <div class="cta">
         <a href="onboarding.html" class="btn btn-primary">Nezávazná konzultace</a>
         <a href="#portfolio" class="btn btn-outline">Moje práce</a>
@@ -236,7 +256,7 @@
         <ul>
             <li><a href="#sluzby">Služby</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#aplikace">Aplikace</a></li>
             <li><a href="ukazka-zdarma.html">Ukázka zdarma</a></li>
             <li><a href="#cenik">Ceník</a></li>
             <li><a href="#kontakt">Kontakt</a></li>
@@ -244,6 +264,8 @@
         <button class="hamburger" onclick="document.querySelector('.site-nav ul').classList.toggle('open')">&#9776;</button>
     </div>
 </nav>
+
+<script>document.querySelectorAll('.site-nav ul a').forEach(a => a.addEventListener('click', () => document.querySelector('.site-nav ul').classList.remove('open')));</script>
 
 <!-- STATS -->
 <div class="stats-bar">
@@ -322,7 +344,7 @@
                         <div class="carousel-img"><img src="img/portfolio/realityx.jpg" alt="RealityX — realitní platforma"></div>
                         <div class="carousel-info">
                             <h3>RealityX — můj vlastní projekt</h3>
-                            <p>Realitní platforma s AI. Reality bez nečitelných inzerátů. AI vyhledávání v přirozeném jazyce, AVM ocenění, BankID ověření majitelů a kalkulačka hypoték napojená na živé ČNB sazby.</p>
+                            <p>Realitní web s vyhledáváním v běžné řeči a kalkulačkou hypoték. Zatím v beta provozu s ukázkovými inzeráty.</p>
                             <div class="carousel-tags"><span>Vlastní projekt</span><span>Reality</span><span>AI</span></div>
                             <span class="carousel-visit">Navštívit web &#8599;</span>
                         </div>
@@ -345,6 +367,55 @@
         </div>
         <div class="carousel-dots" id="carouselDots"></div>
         <div class="carousel-counter" id="carouselCounter"></div>
+    </div>
+</section>
+
+<!-- APLIKACE -->
+<section id="aplikace" class="apps">
+    <div class="section-inner">
+        <div class="section-label">Aplikace</div>
+        <h2 class="section-title">Když web nestačí</h2>
+        <p class="section-subtitle">Umím postavit i jednoduchou aplikaci na míru, třeba místo složitého Excelu nebo papírů. Tohle jsou moje vlastní projekty. Cenu řeknu předem podle rozsahu.</p>
+        <div class="apps-grid">
+            <div class="app-card">
+                <img src="img/portfolio/app-jidelak.jpg" alt="Aplikace Jídelák" width="900" height="600" loading="lazy">
+                <div class="app-info">
+                    <h3>Jídelák</h3>
+                    <p>Systém pro jídelny a restaurace: receptury, týdenní jídelníček, nákup a náklady na porci.</p>
+                    <div class="app-foot"><span>Prototyp, předvedu osobně</span></div>
+                </div>
+            </div>
+            <div class="app-card">
+                <img src="img/portfolio/app-recepty.jpg" alt="Aplikace Receptury ze sešitů" width="900" height="600" loading="lazy">
+                <div class="app-info">
+                    <h3>Receptury ze sešitů</h3>
+                    <p>Ručně psané receptury z kuchyně převedené do aplikace. Přepočítá množství a přepne jazyk. Na obrázku je ukázkový recept.</p>
+                    <div class="app-foot"><span>V přípravě, další sešity přibývají</span></div>
+                </div>
+            </div>
+            <div class="app-card">
+                <img src="img/portfolio/app-rodice.jpg" alt="Aplikace Průvodce rodičů" width="900" height="600" loading="lazy">
+                <div class="app-info">
+                    <h3>Průvodce rodičů</h3>
+                    <p>Společný deník miminka pro oba rodiče, který upozorní, když něco podle zápisů nesedí. Údaje na obrázku jsou smyšlené.</p>
+                    <div class="app-foot"><span>Používá se soukromě</span></div>
+                </div>
+            </div>
+            <div class="app-card">
+                <img src="img/portfolio/app-kostky.jpg" alt="Aplikace Kostky" width="900" height="600" loading="lazy">
+                <div class="app-info">
+                    <h3>Kostky</h3>
+                    <p>Počítadlo bodů pro 2 až 8 hráčů, které hlídá pravidla hry.</p>
+                    <div class="app-foot"><a href="https://okiudlla.github.io/kostky/" target="_blank" rel="noopener noreferrer">Vyzkoušet aplikaci &#8599;</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="app-prices">
+            <div><strong>Jednoduchá aplikace od 15&nbsp;000&nbsp;Kč</strong><span>Kalkulačka nebo počítadlo bez přihlašování, třeba jako Kostky.</span></div>
+            <div><strong>S přihlášením a ukládáním dat od 45&nbsp;000&nbsp;Kč</strong><span>Evidence, deník nebo malý systém pro pár lidí. Rozsáhlejší systémy stojí víc.</span></div>
+            <div><strong>Provoz od 990&nbsp;Kč měsíčně</strong><span>Server, databáze, zálohy a dohled.</span></div>
+        </div>
+        <p class="price-note">Uvedené ceny jsou nejnižší možné. Podle rozsahu aplikace může být cena vyšší. Přesnou cenu a termín dostanete v nabídce předem, než se na čemkoli domluvíme.</p>
     </div>
 </section>
 
@@ -373,7 +444,7 @@
             <div class="step">
                 <div class="step-num">04</div>
                 <h3>Spuštění & podpora</h3>
-                <p>Nasadím řešení. Poskytuji záruku a měsíční podporu.</p>
+                <p>Nasadím řešení. Dál se můžu starat o hosting, zálohy a drobné úpravy.</p>
             </div>
         </div>
     </div>
@@ -456,9 +527,8 @@
 
 <footer>
     <div class="inner">
-        <p>&copy; 2026 Ondřej Kudlička — Kudli. marketing &middot; IČO: 07271751</p>
+        <p>&copy; 2026 Ondřej Kudlička — Kudli. marketing &middot; IČO: 07271751<br>Sídlo: Hubrova 2263/7, 628 00 Brno-Líšeň. Zapsán v živnostenském rejstříku. Nejsem plátce DPH.</p>
         <div class="links">
-            <a href="blog.html">Blog</a>
             <a href="ukazka-zdarma.html">Ukázka zdarma</a>
             <a href="roi-kalkulator.html">ROI</a>
             <a href="reference.html">Napište referenci</a>
