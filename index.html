@@ -137,6 +137,9 @@
         /* PROCESS */
         .process { background:var(--white); }
         .process-steps { display:grid; grid-template-columns:repeat(4, 1fr); gap:1.5rem; }
+        .about-grid { display:grid; grid-template-columns:18rem 1fr; gap:3.5rem; align-items:center; }
+        .about-grid img { display:block; width:100%; height:auto; border-radius:12px; }
+        @media(max-width:768px) { .about-grid { grid-template-columns:1fr; gap:2rem; } .about-grid img { max-width:16rem; } }
         .about-text { max-width:40rem; margin-top:1.25rem; font-size:1.05rem; line-height:1.7; color:var(--text-mid); }
         .about-text p + p { margin-top:1rem; }
         .step { padding:2rem; border-radius:12px; border:1px solid var(--border); }
@@ -506,14 +509,17 @@
     </div>
 </section>
 
-<!-- O MNĚ: až bude fotka, patří vlevo vedle textu -->
+<!-- O MNĚ -->
 <section class="process" id="o-mne">
-    <div class="section-inner">
+    <div class="section-inner about-grid">
+        <img src="ondra.jpg" width="800" height="1000" loading="lazy" alt="Ondřej Kudlička">
+        <div>
         <div class="section-label">O mně</div>
         <h2 class="section-title">Jsem Ondra z Brna</h2>
         <div class="about-text">
             <p>Roky pracuju v gastru, takže vím, jak málo času má malý podnik a co od webu doopravdy potřebuje. Tři roky se věnuju AI a vlastním projektům a dnes z toho dělám weby pro živnostníky a malé firmy.</p>
             <p>Nejsem agentura, takže se každému projektu věnuju osobně, od návrhu až po správu. Mám rodinu a jsem tady, takže nezmizím, když budete něco potřebovat.</p>
+        </div>
         </div>
     </div>
 </section>
